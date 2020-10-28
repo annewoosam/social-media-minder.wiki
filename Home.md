@@ -1,6 +1,6 @@
 Welcome to the social-media-minder wiki!
 
-Some useful statistics on the relative audience size and demographics of YouTube(2 billion users globally), Pinterest(400 million Q2 2020), Facebook(2.7 billion Q2 2020), Instagram(1 billion June 2018) and Twitter can be found at:
+Some useful statistics on the relative audience size and demographics of YouTube(2 billion users globally) Facebook(2.7 billion Q2 2020), Instagram(1 billion June 2018), Twitter (152 million Q4 2019) and Pinterest(400 million Q2 2020) can be found at:
 
 https://www.businessofapps.com/data/youtube-statistics/
 
@@ -77,5 +77,9 @@ https://www.statista.com/statistics/463353/pinterest-global-mau/#:~:text=As%20of
 Facebook stats:
 https://www.statista.com/statistics/264810/number-of-monthly-active-facebook-users-worldwide/
 
-Instagram:
+Instagram stats:
 https://www.statista.com/statistics/578364/countries-with-most-instagram-users/
+
+Twitter stats:
+https://www.statista.com/topics/737/twitter/
+Note that there is reported outflow of users to Instagram and Snapchat.
