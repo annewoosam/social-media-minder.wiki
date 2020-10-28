@@ -17,9 +17,16 @@ https://www.businessofapps.com/data/youtube-statistics/
 *as of Q3 2019
 
 Source: Statista
-|18-24|25-34|45-54|55-64|65-75|75+|
-|-|-|-|-|-|-|
 
+Top 6 networks by usage in US by age per We are Flint
+|Rank|18-24|25-34|45-54|55-64|65-75|75+|
+|-|-|-|-|-|-|-|
+|1|YouTube|YouTube|YouTube|YouTube|YouTube|Facebook|Facebook|
+|2|Facebook|Facebook|Facebook|Facebook|Facebook|YouTube|YouTube|
+|3|FB Messenger|FB Messenger|FB Messenger|FB Messenger|FB Messenger|FB Messenger|FB Messenger|
+|4|Instagram|Whatsapp|Whatsapp|Whatsapp|Whatsapp|Whatsapp|Skype|
+|5|Whatsapp|Instagram|Twitter|Twitter|Twitter|Skype|Whatsapp|
+|6|Snapchat|Twitter|Instagram|Skype|Skype|Google+|Twitter|
 
 |https://blog.hootsuite.com/youtube-stats-marketers/|
 |---|
