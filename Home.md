@@ -4,7 +4,7 @@ Some useful statistics on the relative audience size and demographics of YouTube
 
 https://www.businessofapps.com/data/youtube-statistics/
 
-<img src="https://1z1euk35x7oy36s8we4dr6lo-wpengine.netdna-ssl.com/wp-content/uploads/2018/05/YouTube-popularity-age-groups-US-UK.jpg"src>
+<img src="[Social Media Sites Stats](https://1z1euk35x7oy36s8we4dr6lo-wpengine.netdna-ssl.com/wp-content/uploads/2018/05/YouTube-popularity-age-groups-US-UK.jpg)"src>
 
 May 2019	2 billion
 YouTube US penetration by age*
@@ -17,8 +17,9 @@ YouTube US penetration by age*
 
 Source: Statista
 
-https://blog.hootsuite.com/youtube-stats-marketers/
-"1. YouTube has 2 billion logged-in monthly users"
+|https://blog.hootsuite.com/youtube-stats-marketers/|
+|---|
+|"1. YouTube has 2 billion logged-in monthly users"|
 "2. 73% of adults in the U.S. use YouTube"
 "3. 81% of 15–25 year-olds in the U.S. use YouTube"
 "4. Almost 15% of YouTube’s site traffic comes from the U.S."
