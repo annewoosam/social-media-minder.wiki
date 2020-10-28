@@ -1,0 +1,56 @@
+Welcome to the social-media-minder wiki!
+
+Some useful statistics on the relative audience size and demographics of YouTube, Pinterest, Facebook, Instagram and Twitter can be found at:
+
+https://www.businessofapps.com/data/youtube-statistics/
+
+<img src="https://1z1euk35x7oy36s8we4dr6lo-wpengine.netdna-ssl.com/wp-content/uploads/2018/05/YouTube-popularity-age-groups-US-UK.jpg"src>
+
+May 2019	2 billion
+YouTube US penetration by age*
+15-25	81%
+26-35	71%
+36-45	67%
+46-55	66%
+56+	58%
+*as of Q3 2019
+
+Source: Statista
+
+https://blog.hootsuite.com/youtube-stats-marketers/
+"1. YouTube has 2 billion logged-in monthly users"
+"2. 73% of adults in the U.S. use YouTube"
+"3. 81% of 15–25 year-olds in the U.S. use YouTube"
+"4. Almost 15% of YouTube’s site traffic comes from the U.S."
+"5. 93% of video watchers in India are watching YouTube"
+"6. Only 33% of popular YouTube videos are in English"
+"7. People upload 500 hours of video every minute"
+"8. Each visitor spends 11m 24s per day on YouTube, on average"
+"9. 70% of what people watch on YouTube is determined by its recommendation algorithm"
+"10. Each visit to YouTube involves 6.5 pageviews, on average"
+"11. 10% of the most popular YouTube videos draw 79% of views"
+"12. Over 70% of YouTube views are on mobile"
+"13. YouTube views on connected TV screens have increased 39%"
+"14. When choosing what to watch, whether a video relates to a viewer’s interests is 3x more important to people than whether it has a famous actor"
+"15. Likewise, relevance to personal interests is 1.6x more important to viewers than production value"
+"16. Watch time for videos on “which product to buy” doubled between 2017 and 2018"
+"17. 70% more YouTube users are engaging with creators and channels"
+"18. People are watching 70% less harmful/misinformative/borderline video content on YouTube"
+"19. In the U.S. alone, YouTube will make 5.5 billion dollars in advertising revenue in 2020"
+"20. The number of channels that earn $10,000 USD per year or more on YouTube grew by 50%, year over year"
+"21. YouTube’s Google Preferred ads lift ad recall by 112%"
+"22. YouTube is the second most-preferred platform for watching video on TV screens among 18 to 34 year olds, after Netflix"
+"23. Men speak 2x as much as women in YouTube ads, and receive 56% of overall screen time"
+
+https://www.oberlo.com/blog/youtube-statistics
+Oberlo article summary:
+"1. YouTube has 2 billion users worldwide."
+"2. 79 percent of Internet users have their own YouTube account."
+"3. Almost eight out of ten marketers consider YouTube to be the most effective video marketing platform."
+"4. 94 percent of American users between the age range of 18-44 year old accessed YouTube at least once a month."
+"5. Everyday people watch one billion hours of video on YouTube."
+"6. 62 percent of businesses use YouTube as a channel to post video content."
+"7. More than 70 percent of YouTube watch time comes from mobile devices."
+"8. 90 percent of people say they discover new brands or products on YouTube."
+"9. 400 hours of video are uploaded to YouTube every minute worldwide."
+"10. 90 percent of US digital video viewers use YouTube, the most popular channel for digital video consumption."
