@@ -1,6 +1,6 @@
 Welcome to the social-media-minder wiki!
 
-Some useful statistics on the relative audience size and demographics of YouTube, Pinterest, Facebook, Instagram and Twitter can be found at:
+Some useful statistics on the relative audience size and demographics of YouTube(2 billion users globally), Pinterest, Facebook, Instagram and Twitter can be found at:
 
 https://www.businessofapps.com/data/youtube-statistics/
 
