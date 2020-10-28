@@ -1,6 +1,6 @@
 Welcome to the social-media-minder wiki!
 
-Some useful statistics on the relative audience size and demographics of YouTube(2 billion users globally), Pinterest, Facebook, Instagram and Twitter can be found at:
+Some useful statistics on the relative audience size and demographics of YouTube(2 billion users globally), Pinterest(400 million Q2 2020), Facebook, Instagram and Twitter can be found at:
 
 https://www.businessofapps.com/data/youtube-statistics/
 
@@ -70,3 +70,6 @@ Source: Statista
 "8. 90 percent of people say they discover new brands or products on YouTube."
 "9. 400 hours of video are uploaded to YouTube every minute worldwide."
 "10. 90 percent of US digital video viewers use YouTube, the most popular channel for digital video consumption."
+
+Pinterest stats:
+https://www.statista.com/statistics/463353/pinterest-global-mau/#:~:text=As%20of%20the%20second%20quarter,million%20international%20monthly%20active%20users.
