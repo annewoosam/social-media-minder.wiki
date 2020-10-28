@@ -8,11 +8,11 @@ https://www.businessofapps.com/data/youtube-statistics/
 
 |May 2019|	2 billion|
 |YouTube US penetration by age*||
-|15-25|	81%|
-26-35	71%
-36-45	67%
-46-55	66%
-56+	58%
+|15-25|81%|
+|26-35|71%|
+|36-45|67%|
+|46-55|66%|
+|56+|58%|
 *as of Q3 2019
 
 Source: Statista
