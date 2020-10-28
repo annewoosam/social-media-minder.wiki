@@ -6,6 +6,16 @@ https://www.businessofapps.com/data/youtube-statistics/
 
 [Social Media Sites Stats](https://1z1euk35x7oy36s8we4dr6lo-wpengine.netdna-ssl.com/wp-content/uploads/2018/05/YouTube-popularity-age-groups-US-UK.jpg)
 
+Top 6 networks by usage in US by age per We are Flint
+|Rank|18-24|25-34|45-54|55-64|65-75|75+|
+|-|-|-|-|-|-|-|
+|1|YouTube|YouTube|Facebook|Facebook|Facebook|Facebook|Facebook|
+|2|Facebook|Facebook|YouTube|YouTube|YouTube|YouTube|YouTube|
+|3|FB Messenger|FB Messenger|FB Messenger|FB Messenger|FB Messenger|FB Messenger|FB Messenger|
+|4|Instagram|Instagram|Instagram|Pinterest|Pinterest|Google+|Google+|
+|5|Snapchat|Pinterest|Pinterest|Google+|Google+|Pinterest|Pinterest|
+|6|Pinterest|Snapchat|Google+|Twitter|Twitter|LinkedIn|LinkedIn|
+
 |May 2019|	2 billion|
 |YouTube US penetration by age*||
 |-|-|
@@ -17,16 +27,6 @@ https://www.businessofapps.com/data/youtube-statistics/
 *as of Q3 2019
 
 Source: Statista
-
-Top 6 networks by usage in US by age per We are Flint
-|Rank|18-24|25-34|45-54|55-64|65-75|75+|
-|-|-|-|-|-|-|-|
-|1|YouTube|YouTube|Facebook|Facebook|Facebook|Facebook|Facebook|
-|2|Facebook|Facebook|YouTube|YouTube|YouTube|YouTube|YouTube|
-|3|FB Messenger|FB Messenger|FB Messenger|FB Messenger|FB Messenger|FB Messenger|FB Messenger|
-|4|Instagram|Instagram|Instagram|Pinterest|Pinterest|Google+|Google+|
-|5|Snapchat|Pinterest|Pinterest|Google+|Google+|Pinterest|Pinterest|
-|6|Pinterest|Snapchat|Google+|Twitter|Twitter|LinkedIn|LinkedIn|
 
 |https://blog.hootsuite.com/youtube-stats-marketers/|
 |---|
