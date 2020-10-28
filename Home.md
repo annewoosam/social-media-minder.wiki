@@ -7,8 +7,8 @@ https://www.businessofapps.com/data/youtube-statistics/
 [Social Media Sites Stats](https://1z1euk35x7oy36s8we4dr6lo-wpengine.netdna-ssl.com/wp-content/uploads/2018/05/YouTube-popularity-age-groups-US-UK.jpg)
 
 Top 6 networks by usage in US by age per We are Flint
-|Rank|18-24|25-34|45-54|55-64|65-75|75+|
-|-|-|-|-|-|-|-|
+|Rank|18-24|25-34|35-44|45-54|55-64|65-75|75+|
+|-|-|-|-|-|-|-|-|
 |1|YouTube|YouTube|Facebook|Facebook|Facebook|Facebook|Facebook|
 |2|Facebook|Facebook|YouTube|YouTube|YouTube|YouTube|YouTube|
 |3|FB Messenger|FB Messenger|FB Messenger|FB Messenger|FB Messenger|FB Messenger|FB Messenger|
