@@ -15,6 +15,7 @@ Top 6 networks by usage in US by age per We are Flint
 |4|Instagram|Instagram|Instagram|Pinterest|Pinterest|Google+|Google+|
 |5|Snapchat|Pinterest|Pinterest|Google+|Google+|Pinterest|Pinterest|
 |6|Pinterest|Snapchat|Google+|Twitter|Twitter|LinkedIn|LinkedIn|
+[Note:Facebook/FB Messenger/Instagram are related; YouTube and Google are related and Google+ closed to new accountholders. LinkedIn is a professional network.]
 
 |May 2019|	2 billion|
 |YouTube US penetration by age*||
