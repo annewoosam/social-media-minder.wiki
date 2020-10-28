@@ -18,6 +18,9 @@ https://www.businessofapps.com/data/youtube-statistics/
 
 Source: Statista
 
+|-|-|-|-|-|-|
+|18-24|25-34|45-54|55-64|65-75|75+|
+
 |https://blog.hootsuite.com/youtube-stats-marketers/|
 |---|
 |"1. YouTube has 2 billion logged-in monthly users"|
