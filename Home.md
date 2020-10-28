@@ -4,7 +4,7 @@ Some useful statistics on the relative audience size and demographics of YouTube
 
 https://www.businessofapps.com/data/youtube-statistics/
 
-<img src="[Social Media Sites Stats](https://1z1euk35x7oy36s8we4dr6lo-wpengine.netdna-ssl.com/wp-content/uploads/2018/05/YouTube-popularity-age-groups-US-UK.jpg)"src>
+[Social Media Sites Stats](https://1z1euk35x7oy36s8we4dr6lo-wpengine.netdna-ssl.com/wp-content/uploads/2018/05/YouTube-popularity-age-groups-US-UK.jpg)
 
 May 2019	2 billion
 YouTube US penetration by age*
@@ -43,8 +43,9 @@ Source: Statista
 "22. YouTube is the second most-preferred platform for watching video on TV screens among 18 to 34 year olds, after Netflix"
 "23. Men speak 2x as much as women in YouTube ads, and receive 56% of overall screen time"
 
-https://www.oberlo.com/blog/youtube-statistics
-Oberlo article summary:
+|https://www.oberlo.com/blog/youtube-statistics|
+|--|
+|Oberlo article summary:|
 "1. YouTube has 2 billion users worldwide."
 "2. 79 percent of Internet users have their own YouTube account."
 "3. Almost eight out of ten marketers consider YouTube to be the most effective video marketing platform."
