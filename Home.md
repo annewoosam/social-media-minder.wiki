@@ -91,6 +91,7 @@ www.socialblade.com
 https://ytplaylist-len.herokuapp.com/
 
 **Individual Channel Stats measured:**
+
 This chart shows the likely relationship between amount of content available and number of subscribers. It suggests that creating and posting at least 100 videos at a sustainable pace will help reach the 1,000 subscriber goal.
 
 |Number of Videos|Avg. Subscribers|Average Views|
@@ -101,6 +102,8 @@ This chart shows the likely relationship between amount of content available and
 |1000-9999|5300|1,700,000|
 
 https://fullscreen.com/2014/05/19/getting-over-the-1000-subscriber-hurdle/
+
+Note that there are advertising options. You should carefully weigh the limited payout of affiliate advertising for all but top producers against minimum likely advertising budgets such as $4k-6k for Google Ads per year and anywhere from $50k to $500k to engage companies to try make a channel video go viral.
 
 |Stats for|URL|
 |-|-|
