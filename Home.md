@@ -86,6 +86,8 @@ A Google Chrome extension is available for Social Blade which Includes projected
 
 www.socialblade.com
 
+See also https://influencermarketinghub.com/how-much-do-youtubers-make/
+
 **Find the length of your playlist.**
 
 https://ytplaylist-len.herokuapp.com/
@@ -104,6 +106,12 @@ This chart shows the likely relationship between amount of content available and
 https://fullscreen.com/2014/05/19/getting-over-the-1000-subscriber-hurdle/
 
 Note that there are advertising options. You should carefully weigh the limited payout of affiliate advertising for all but top producers against minimum likely advertising budgets such as $4k-6k for Google Ads per year and anywhere from $50k to $500k to engage companies to try make a channel video go viral.
+
+ 
+For more on earnings see https://turbo.intuit.com/blog/relationships/how-much-do-youtubers-make-5035/#:~:text=With%20the%20average%20YouTube%20pay,%245%20per%201%2C000%20video%20views. 
+https://www.forbes.com/sites/jrose/2019/03/21/how-much-do-youtubers-really-make/?sh=6fac3e237d2b
+
+The bottom line: keep your costs under control where possible given the low earnings potential for most channels.
 
 |Stats for|URL|
 |-|-|
