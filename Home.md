@@ -4,13 +4,13 @@ Some useful statistics on the relative audience size and demographics of Social 
 
 |Site|Users|Measured|
 |-|-|-|
-|YouTube|2 billion users globally)|not listed|
+|YouTube|2 billion users globally)|May 2019|
 |Pinterest|400 million| Q2 2020|
 |Twitter|152 million| Q4 2019|
 |Facebook|2.7 billion| Q2 2020|
 |Instagram|1 billion|June 2018|
 
-Source: https://www.businessofapps.com/data/youtube-statistics/
+Sources: https://www.businessofapps.com/data/youtube-statistics/, Statista.
 
 [Social Media Sites Stats](https://1z1euk35x7oy36s8we4dr6lo-wpengine.netdna-ssl.com/wp-content/uploads/2018/05/YouTube-popularity-age-groups-US-UK.jpg)
 
@@ -27,7 +27,6 @@ Top 6 networks by usage in US by age per We are Flint
 
 [Note:Facebook/FB Messenger/Instagram are related; YouTube and Google are related and Google+ closed to new accountholders. LinkedIn is a professional network.]
 
-|May 2019|	2 billion|
 |YouTube US penetration by age*||
 |-|-|
 |15-25|81%|
