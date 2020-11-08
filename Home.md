@@ -70,6 +70,15 @@ Source: Statista
 "8. 90 percent of people say they discover new brands or products on YouTube."
 "9. 400 hours of video are uploaded to YouTube every minute worldwide."
 "10. 90 percent of US digital video viewers use YouTube, the most popular channel for digital video consumption."
+**Individual Channel Stats Tools**
+
+www.socialblade.com
+
+Includes projected subscribers and date of attainment based on current stats.
+
+https://ytplaylist-len.herokuapp.com/
+
+**Find the length of your playlist.**
 
 Pinterest stats:
 https://www.statista.com/statistics/463353/pinterest-global-mau/#:~:text=As%20of%20the%20second%20quarter,million%20international%20monthly%20active%20users.
@@ -83,3 +92,16 @@ https://www.statista.com/statistics/578364/countries-with-most-instagram-users/
 Twitter stats:
 https://www.statista.com/topics/737/twitter/
 Note that there is reported outflow of users to Instagram and Snapchat.
+
+To be integrated into this app:
+
+|Youtube|Pinterest|Web|Facebook|Instagram|Twitter|
+|-|-|-|-|-|-|
+|youtube_channels|-|-|-|-|-|
+|youtube_playlists|-|-|-|-|-|
+|youtube_videos|-|-|-|-|-|
+|youtube_creator_monthly|-|-|-|-|-|
+|youtube_hours|-|-|-|-|-|
+|youtube_comments|-|-|-|-|-|
+
+
