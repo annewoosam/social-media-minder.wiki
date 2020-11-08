@@ -111,7 +111,7 @@ Note that there are advertising options. You should carefully weigh the limited 
 For more on earnings see https://turbo.intuit.com/blog/relationships/how-much-do-youtubers-make-5035/#:~:text=With%20the%20average%20YouTube%20pay,%245%20per%201%2C000%20video%20views. 
 https://www.forbes.com/sites/jrose/2019/03/21/how-much-do-youtubers-really-make/?sh=6fac3e237d2b
 
-The bottom line: keep your costs under control where possible given the low earnings potential for most channels.
+The bottom line: keep your costs under control where possible given the low earnings potential for most channels, especially in the beginning years. Experiment and learn. Refactor what you learn into your next videos as you are likely to need 100 or more to even start offsetting any costs you incur.
 
 |Stats for|URL|
 |-|-|
