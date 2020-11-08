@@ -4,7 +4,7 @@ Some useful statistics on the relative audience size and demographics of Social 
 
 |Site|Users|Measured|
 |-|-|-|
-|YouTube|2 billion users globally)|May 2019|
+|YouTube|2 billion|May 2019|
 |Pinterest|400 million| Q2 2020|
 |Twitter|152 million| Q4 2019|
 |Facebook|2.7 billion| Q2 2020|
