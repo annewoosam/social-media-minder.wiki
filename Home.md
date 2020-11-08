@@ -97,11 +97,13 @@ To be integrated into this app:
 
 |Youtube|Pinterest|Web|Facebook|Instagram|Twitter|
 |-|-|-|-|-|-|
-|youtube_channels|-|-|-|-|-|
+|youtube_channels|web-traffic|-|-|-|-|
 |youtube_playlists|-|-|-|-|-|
-|youtube_videos|-|-|-|-|-|
+|youtube_videos|web-videos|-|-|-|-|
 |youtube_creator_monthly|-|-|-|-|-|
 |youtube_hours|-|-|-|-|-|
-|youtube_comments|-|-|-|-|-|
-
-
+|youtube_comments|web-blog|-|-|-|-|
+|-|web-commerce|-|-|-|-|
+|-|-|pinterest-pins|-|-|-|
+|-|-|-|-|instagram-images|-|
+|-|-|-|-|-|twitter-tweets|
