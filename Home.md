@@ -124,7 +124,7 @@ Note that there is reported outflow of users to Instagram and Snapchat.
 
 To be integrated into this app:
 
-|Youtube|Pinterest|Web|Facebook|Instagram|Twitter|
+|Youtube|Web|Pinterest|Facebook|Instagram|Twitter|
 |-|-|-|-|-|-|
 |youtube_channels|web-traffic|-|-|-|-|
 |youtube_playlists|-|-|-|-|-|
