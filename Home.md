@@ -70,15 +70,28 @@ Source: Statista
 "8. 90 percent of people say they discover new brands or products on YouTube."
 "9. 400 hours of video are uploaded to YouTube every minute worldwide."
 "10. 90 percent of US digital video viewers use YouTube, the most popular channel for digital video consumption."
+
 **Individual Channel Stats Tools**
 
 www.socialblade.com
+
+A Google Chrome extension is available for Social Blade. Stats will display on the mid-right.
 
 Includes projected subscribers and date of attainment based on current stats.
 
 https://ytplaylist-len.herokuapp.com/
 
 **Find the length of your playlist.**
+
+Individual Channel Stats measured:
+
+|Number of Videos|Avg. Subscribers|Average Views|
+|0-9|11|2900|
+|10-99|131|26|
+|100-999|834-177|
+|1000-9999|5300|1.7 mil|
+
+https://fullscreen.com/2014/05/19/getting-over-the-1000-subscriber-hurdle/
 
 Pinterest stats:
 https://www.statista.com/statistics/463353/pinterest-global-mau/#:~:text=As%20of%20the%20second%20quarter,million%20international%20monthly%20active%20users.
