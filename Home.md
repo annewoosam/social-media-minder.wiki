@@ -105,5 +105,6 @@ To be integrated into this app:
 |youtube_comments|web-blog|-|-|-|-|
 |-|web-commerce|-|-|-|-|
 |-|-|pinterest-pins|-|-|-|
+|-|-|-|facebook-posts|-|-|
 |-|-|-|-|instagram-images|-|
 |-|-|-|-|-|twitter-tweets|
