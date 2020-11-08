@@ -87,10 +87,10 @@ Individual Channel Stats measured:
 
 |Number of Videos|Avg. Subscribers|Average Views|
 |-|-|-|
-|0-9|11|2900|
-|10-99|131|26|
-|100-999|834-177|
-|1000-9999|5300|1.7 mil|
+|0-9|11|2,900|
+|10-99|131|26,000|
+|100-999|834|177,000|
+|1000-9999|5300|1,700,000|
 
 https://fullscreen.com/2014/05/19/getting-over-the-1000-subscriber-hurdle/
 
