@@ -86,6 +86,7 @@ https://ytplaylist-len.herokuapp.com/
 Individual Channel Stats measured:
 
 |Number of Videos|Avg. Subscribers|Average Views|
+|-|-|-|
 |0-9|11|2900|
 |10-99|131|26|
 |100-999|834-177|
@@ -93,17 +94,13 @@ Individual Channel Stats measured:
 
 https://fullscreen.com/2014/05/19/getting-over-the-1000-subscriber-hurdle/
 
-Pinterest stats:
-https://www.statista.com/statistics/463353/pinterest-global-mau/#:~:text=As%20of%20the%20second%20quarter,million%20international%20monthly%20active%20users.
+|Stats for|URL|
+|-|-|
+|Pinterest stats:| https://www.statista.com/statistics/463353/pinterest-global-mau/#:~:text=As%20of%20the%20second%20quarter,million%20international%20monthly%20active%20users.|
+|Facebook stats:|https://www.statista.com/statistics/264810/number-of-monthly-active-facebook-users-worldwide/|
+|Instagram stats:|https://www.statista.com/statistics/578364/countries-with-most-instagram-users/|
+|Twitter stats:|https://www.statista.com/topics/737/twitter/|
 
-Facebook stats:
-https://www.statista.com/statistics/264810/number-of-monthly-active-facebook-users-worldwide/
-
-Instagram stats:
-https://www.statista.com/statistics/578364/countries-with-most-instagram-users/
-
-Twitter stats:
-https://www.statista.com/topics/737/twitter/
 Note that there is reported outflow of users to Instagram and Snapchat.
 
 To be integrated into this app:
