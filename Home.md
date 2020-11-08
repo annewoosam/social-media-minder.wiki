@@ -80,7 +80,7 @@ Source: Statista
 
 **Individual Channel Stats Tools**
 
-If a creator is using the model of supporting a channel through affiliate advertising, their key goals are 1000 subscribers and 4000 hours of watch time per year. Content length and number or videos drives watch time in part (the more content available consistently the better the results) as does how engaging the content is.
+If a creator is using the model of supporting a channel through affiliate advertising, their key goals are 1,000 total subscribers as well as 4000 hours of watch time per year. Content length and number or videos drives watch time in part (the more content available consistently the better the results) as does how engaging the content is.
 
 A Google Chrome extension is available for Social Blade which Includes projected subscribers and date of attainment based on current stats. Stats will display on the mid-right. There is also a milestones feature that tracks when a site has reached certain milestones.
 
@@ -91,6 +91,7 @@ www.socialblade.com
 https://ytplaylist-len.herokuapp.com/
 
 **Individual Channel Stats measured:**
+This chart shows the likely relationship between amount of content available and number of subscribers. It suggests that at least 10 videos at a sustainable pace will help reach the 1,000 subscriber goal.
 
 |Number of Videos|Avg. Subscribers|Average Views|
 |-|-|-|
