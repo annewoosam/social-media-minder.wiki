@@ -91,7 +91,7 @@ www.socialblade.com
 https://ytplaylist-len.herokuapp.com/
 
 **Individual Channel Stats measured:**
-This chart shows the likely relationship between amount of content available and number of subscribers. It suggests that at least 10 videos at a sustainable pace will help reach the 1,000 subscriber goal.
+This chart shows the likely relationship between amount of content available and number of subscribers. It suggests that creating and posting at least 100 videos at a sustainable pace will help reach the 1,000 subscriber goal.
 
 |Number of Videos|Avg. Subscribers|Average Views|
 |-|-|-|
